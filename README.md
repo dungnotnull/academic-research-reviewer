@@ -52,6 +52,21 @@ python3 hooks/post_review_check.py --review-dir ./review-output
 
 ---
 
+## Supplementary Review Modes (v1.1.0)
+
+In addition to the full 8-phase review, four supplementary modes can be invoked on demand:
+
+| Mode | Trigger | What It Does |
+|------|---------|-------------|
+| **Idea Evaluation** | "evaluate this idea", "score this idea", "novelty check" | Evaluates a research idea before time is invested: 5-dimension scoring (Higher/Faster/Stronger/Cheaper/Broader), fatal-flaws audit, paradigm-shift probe, feasibility check |
+| **Paper Structure Audit** | "check paper structure", "audit logic chain" | Audits the logical structure of a draft: Introduction flowchart, contribution alignment, challenge-module mapping, running example consistency |
+| **Figure Quality Audit** | "check my figures", "audit my visualizations" | Audits figures against top-venue standards: vector format, font size, color-blind safety, caption quality, chart type matching |
+| **Pre-Submission Review** | "pre-submission review", "audit before submission" | 5-dimension pre-submission check: macro logic, writing details, English grammar, LaTeX/format, figure quality, banned AI-tone vocabulary scan |
+
+These modes are adapted from and inspired by [Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills), extending their research-creation skills into a review/audit context.
+
+---
+
 ## 8-Phase Review Workflow
 
 | Phase | Focus | Key Output |
@@ -80,6 +95,9 @@ python3 hooks/post_review_check.py --review-dir ./review-output
 ---
 
 ## Verdict Scale
+
+> **v1.1.0** adds 4 supplementary review modes and 5 new reference documents, adapted from [Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills). See [CHANGELOG](#changelog) for details.
+
 
 | Score | Decision |
 |-------|---------|

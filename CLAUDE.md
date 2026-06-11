@@ -156,6 +156,21 @@ Every issue must cite: location + severity + specific description + fix directio
 
 ---
 
+## Supplementary Sub-Skills (v1.1.0)
+
+In addition to the 8-phase review workflow, four supplementary sub-skills can be invoked on demand:
+
+| Sub-Skill | Trigger | Purpose |
+|-----------|---------|---------|
+| idea-evaluator.md | evaluate this idea, score this idea, assess feasibility, novelty check | Research idea evaluation with 5-dimension framework, fatal-flaws audit, paradigm-shift probe |
+| paper-structure-auditor.md | check paper structure, audit logic chain, verify contribution alignment | Paper logical structure audit: Introduction flowchart, contribution alignment, running example |
+| figure-quality-auditor.md | check my figures, audit my figures, are my charts professional | Figure and visualization quality audit against top-venue standards |
+| pre-submission-reviewer.md | pre-submission review, audit before submission, check the draft | 5-dimension pre-submission review: macro logic, writing, grammar, format, figures |
+
+**Integration with Supervisor-Skills**: The supplementary sub-skills and new references are adapted from and inspired by the [Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) project, which provides AI skills for the research creation lifecycle (idea evaluation, paper structure, figure design, pre-submission review). Our project extends these into a review/audit context, adding academic rigor frameworks and severity classification.
+
+---
+
 ## Dependencies
 
 Python scripts require no external packages (stdlib only).

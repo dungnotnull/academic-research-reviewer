@@ -2,7 +2,7 @@
 
 ## Project Status: ✅ v1.0.0 COMPLETE
 
-**Last Updated:** 2025-06
+**Last Updated:** 2026-06
 **Current Version:** 1.0.0
 **Next Milestone:** v1.1.0 — Multilingual Support + LaTeX Input
 
@@ -235,3 +235,15 @@
 | L-004 | LaTeX format not parsed by scripts | LOW | v1.1.0 |
 | L-005 | Non-English papers need manual translation | LOW | v1.1.0 |
 | L-006 | Very long dissertations (200+ pages) may hit context limits | MEDIUM | v1.1.0 chapter-by-chapter mode |
+
+### Phase 24-32: v1.1.0 - Supervisor-Skills Integration
+**Key features added:**
+- 4 supplementary sub-skills adapted from [Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills)
+- Idea evaluator with 5-dimension framework (Higher/Faster/Stronger/Cheaper/Broader), fatal-flaws audit, paradigm-shift probe
+- Paper structure auditor with Introduction flowchart check, contribution alignment, running example consistency
+- Figure quality auditor with universal quality rules, type-specific audits, caption quality standards
+- Pre-submission reviewer with 5-dimension review, banned AI-tone vocabulary, em-dash detection, grammar rules
+- 5 new reference documents: fatal flaws, five dimensions, paper structure, writing quality, figure audit
+- Updated SKILL.md with supplementary sub-skills, new review modes (Idea Evaluation, Pre-Submission, Structure Audit, Figure Audit)
+- Updated CLAUDE.md with new architecture diagram and supplementary sub-skills section
+- Updated README.md with new features and attribution

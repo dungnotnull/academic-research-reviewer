@@ -102,6 +102,30 @@ INPUT (paper text / PDF / abstract)
 OUTPUT: Complete Peer Review Report
 ```
 
+
+SUPPLEMENTARY SUB-SKILLS (invoked on demand):
+
+[Supplementary] IDEA EVALUATION
+     sub-skill: idea-evaluator.md
+     Five-dimension scoring, fatal-flaws audit,
+     paradigm-shift probe, feasibility check
+     Verdict: Strong Accept / Accept with Revisions / Reject and Pivot
+
+[Supplementary] PAPER STRUCTURE AUDIT
+     sub-skill: paper-structure-auditor.md
+     Introduction flowchart, contribution alignment,
+     running example consistency, logic chain
+
+[Supplementary] FIGURE QUALITY AUDIT
+     sub-skill: figure-quality-auditor.md
+     Figure inventory, universal quality rules,
+     type-specific audits, caption quality
+
+[Supplementary] PRE-SUBMISSION REVIEW
+     sub-skill: pre-submission-reviewer.md
+     Macro logic, writing details, grammar,
+     LaTeX/format, figure quality, banned-vocabulary scan
+
 ---
 
 ## Phase Summary Format
@@ -143,6 +167,16 @@ Every identified issue must be classified:
 
 ---
 
+## Supplementary References
+
+| Reference | Purpose |
+|-----------|---------|
+| references/fatal-flaws-reference.md | 10 canonical fatal flaws for research ideas |
+| references/five-dimensions-reference.md | Higher/Faster/Stronger/Cheaper/Broader scoring framework |
+| references/paper-structure-reference.md | Introduction flowchart, logic chain, paragraph discipline rules |
+| references/writing-quality-reference.md | Grammar rules, banned AI-tone vocabulary, overclaim patterns |
+| references/figure-audit-reference.md | Figure quality rules, design paradigms, tool recommendations |
+
 ## Output Files
 
 The complete review produces:
@@ -180,6 +214,34 @@ If user says "quick review" or "just the highlights":
 - Run Phases 1, 4, 8 only
 - Produce condensed single-file report
 - Label as "Preliminary Review — Full Review Recommended"
+
+
+## Idea Evaluation Mode
+
+If user says evaluate this idea, score this idea, assess feasibility, novelty check:
+- Run supplementary sub-skill: idea-evaluator.md
+- Produce Idea Evaluation Report with fatal-flaws audit, five-dimension scoring, paradigm-shift probe, feasibility check
+- Do NOT run the full 8-phase review (the paper does not exist yet)
+
+## Pre-Submission Review Mode
+
+If user says pre-submission review, audit before submission, check the draft, final review before deadline:
+- Run supplementary sub-skill: pre-submission-reviewer.md
+- Produce 5-dimension review (macro logic, writing details, grammar, format, figures) plus banned-vocabulary scan
+- Can be run independently OR as an enhancement after the full 8-phase review
+
+## Paper Structure Audit Mode
+
+If user says check paper structure, audit logic chain, verify contribution alignment, is my story coherent:
+- Run supplementary sub-skill: paper-structure-auditor.md
+- Produce structure audit report with flowchart check, alignment verification, consistency check
+
+## Figure Quality Audit Mode
+
+If user says check my figures, audit my figures, are my charts professional, review my visualizations:
+- Run supplementary sub-skill: figure-quality-auditor.md
+- Produce figure quality audit report with inventory, universal rules, type-specific audits, caption quality
+
 
 ---
 

@@ -194,6 +194,36 @@ These cannot be compensated by excellence in other dimensions.
 
 ---
 
+## 5b. Supplementary Sub-Skill Design (v1.1.0)
+
+These four sub-skills are invoked on demand rather than as part of the 8-phase harness. They are adapted from and inspired by the [Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) project.
+
+### Phase S1: Idea Evaluator
+**Goal**: Evaluate a research idea before significant time is invested.
+**Key checks**: 5-dimension scoring (Higher/Faster/Stronger/Cheaper/Broader), fatal-flaws audit (10 canonical flaws), lifecycle-capability matching, paradigm-shift probe, feasibility check
+**Output**: Idea Evaluation Report with verdict (Strong Accept / Accept with Revisions / Reject and Pivot)
+**When to use**: When user submits a research idea, proposal, or asks for feasibility/novelty assessment
+
+### Phase S2: Paper Structure Auditor
+**Goal**: Audit the logical structure of a completed or draft paper.
+**Key checks**: Introduction flowchart (6-paragraph model), challenge-module-contribution alignment, running example consistency, section-level consistency, paragraph discipline, benchmark five-pillar audit
+**Output**: Paper Structure Audit Report with severity-tagged findings
+**When to use**: When user asks to check paper structure, verify logic chain, or audit contribution alignment
+
+### Phase S3: Figure Quality Auditor
+**Goal**: Audit the quality of figures and visualizations against top-venue standards.
+**Key checks**: Universal figure quality rules (vector format, font size, color-blind safety, self-contained captions, honest axes, no chartjunk), type-specific audits (motivated example, solution overview, experimental results), caption quality
+**Output**: Figure Quality Audit Report with inventory and severity-tagged findings
+**When to use**: When user asks to check figure quality, audit visualizations, or review charts for submission readiness
+
+### Phase S4: Pre-Submission Reviewer
+**Goal**: Run a comprehensive pre-submission review across 5 dimensions.
+**Key checks**: Macro logic (Introduction flowchart, contribution mapping, running example), writing details (topic sentences, paragraph discipline), English grammar (articles, tense, which/that, Chinglish patterns), LaTeX/format (equation numbering, citation format, page limits), figure quality (vector, font size, color-blind safety), banned-vocabulary and em-dash scan
+**Output**: Pre-Submission Review Report with 5-dimension findings and final score
+**When to use**: Within one week of a submission deadline, or when user asks to audit before submission
+
+---
+
 ## 6. Script Design
 
 ### analyze_paper.py
